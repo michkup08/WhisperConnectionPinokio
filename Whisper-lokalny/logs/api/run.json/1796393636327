@@ -1,0 +1,9 @@
+[api shell.run]
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. Wszelkie prawa zastrzeżone.
+
+C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && py -3.13 -m whisper %plik% --model medium --language pl --word_timestamps True --output_format json
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/brandysPoprawiny_1.wav"
+C:\Python313\python.exe: No module named whisper
+
+(base) C:\pinokio\api\Whisper-lokalny>

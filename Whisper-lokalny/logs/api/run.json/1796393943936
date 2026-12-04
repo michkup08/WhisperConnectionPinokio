@@ -1,0 +1,14 @@
+[api shell.run]
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. Wszelkie prawa zastrzeżone.
+
+C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && "C:\Users\Michal\AppData\Roaming\Python\Python313\Scripts\whisper.exe" %plik% --model medium --language pl --word_timestamps True --output_format json
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/brandysPoprawiny_3.wav"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\Michal\AppData\Roaming\Python\Python313\Scripts\whisper.exe\__main__.py", line 2, in <module>
+    from whisper.transcribe import cli
+ModuleNotFoundError: No module named 'whisper'
+
+(base) C:\pinokio\api\Whisper-lokalny>

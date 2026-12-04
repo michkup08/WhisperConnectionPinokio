@@ -1,0 +1,9 @@
+[api shell.run]
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. Wszelkie prawa zastrzeżone.
+
+C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && timeout /t 36000 >nul
+timeout: invalid time interval '/t'
+Try 'timeout --help' for more information.
+
+(base) C:\pinokio\api\Whisper-lokalny>

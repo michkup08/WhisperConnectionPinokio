@@ -1,0 +1,9 @@
+[api shell.run]
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. Wszelkie prawa zastrzeżone.
+
+C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && echo Wklej sciezke do pliku i nacisnij Enter: && echo python -m whisper "SCIEZKA_DO_PLIKU.wav" --model medium --language pl --word_timestamps True --output_format json
+Wklej sciezke do pliku i nacisnij Enter:
+python -m whisper "SCIEZKA_DO_PLIKU.wav" --model medium --language pl --word_timestamps True --output_format json
+
+(base) C:\pinokio\api\Whisper-lokalny>

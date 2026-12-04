@@ -1,0 +1,95 @@
+[api shell.run]
+Microsoft Windows [Version 10.0.26200.9974]
+(c) Microsoft Corporation. Wszelkie prawa zastrzeżone.
+
+C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/brandysPoprawiny_5.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.800 --> 00:05.940]  Żył raz pewien inżynier kosmogonik, który rozjaśniał gwiazdy, żeby pokonać ciałość.   
+[00:06.520 --> 00:09.840]  Przybył do mgławicy andromedy, gdy jeszcze była pełna czarnych chmur.
+[00:10.220 --> 00:14.940]  Skręcił zaraz wir wielki, a gdy ten ruszył, kosmogonik sięgnął po swoje promienia.    
+[00:15.300 --> 00:19.380]  Miał ich trzy. Czerwony, fioletowy, nieridzialny.
+[00:20.040 --> 00:23.940]  Zażegnał kulę gwiazdową pierwszym i zaraz stała się czerwonym ulgzydem.
+[00:24.320 --> 00:26.420]  Ale nie zrobiło się jaśli w mgławicy.
+[00:26.420 --> 00:29.740]  Ukuł gwiazdę drugim promieniem, aż zbielała.
+[00:29.960 --> 00:31.940]  Powiedział do swego ucznia. Pilnuj mi je.
+[00:32.320 --> 00:34.420]  A sam poszedł inne rozpalać.
+[00:34.680 --> 00:38.440]  Uczeń czekał tysiąc lat i drugi tysiąc, a inżynier nie wracał.
+[00:38.820 --> 00:40.040]  Znudziło mu się to czekanie.
+[00:40.400 --> 00:43.180]  Podkręcił gwiazdę i z białej stała się błękitna.
+[00:43.640 --> 00:46.380]  Spodobało mu się to i pomyślał, że już wszystko umie.
+[00:46.820 --> 00:49.480]  Chciał jeszcze odkręcić, ale się sparzył.
+[00:49.660 --> 00:52.920]  Poszukał w punsderu, które zestawił kosmogonika, a nic nie ma.
+[00:53.220 --> 00:54.460]  Jakoś za nadtu nic.
+[00:54.460 --> 00:56.920]  Patrzał i nawet dna nie zobaczył.
+[00:56.960 --> 00:59.200]  Domyślił się, że to niewidzialny promień.
+[00:59.400 --> 01:02.200]  Chciał poszturchać nim gwiazdę, nie wiedział jednak jak.
+[01:02.600 --> 01:04.580]  Wziął puzderko i cisnął całe wpogód.
+[01:05.160 --> 01:07.800]  Wszystkie chmury andromedy zajaśniały wtedy,
+[01:08.220 --> 01:10.960]  jakby sto tysięcy słońc naraz zaświeciło.
+[01:11.340 --> 01:13.780]  I stało się w całym mgławicy jasno jak w dzień.
+[01:14.340 --> 01:18.820]  Uradował się i tie, ale niedługa była jego uciepa, gwiazda bowiem pękła.
+[01:19.100 --> 01:20.540]  Nadecioł wtedy kosmogoni.
+[01:20.540 --> 01:23.520]  Widzał szkodę, a że niczego nie chciał zmarnować,
+[01:23.760 --> 01:25.600]  chwytał płomienie i urabiał z nich planety.
+[01:26.060 --> 01:28.440]  Pierwszą stworzył gazową, drugą węglową,
+[01:28.800 --> 01:31.620]  a do trzeciej tylko najcięższe metale zostały.
+[01:31.740 --> 01:33.880]  Wyszła więc z tyłu kula aktynowców.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/Part1.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.000 --> 00:05.740]  Żył Razpebien, inżynier kosmogonik, który rozjaśniał gwiazdy, żeby pokonać ciemność.
+[00:06.560 --> 00:10.480]  Przybył do Mgławicy Andromedy, gdy jeszcze była pewna czarnych chmur.
+[00:11.620 --> 00:16.680]  Skręcił zaraz wir wielki, a gdy ten ruszył, kosmogonik sięgnął po swoje promienie.    
+[00:18.720 --> 00:22.140]  Miał ich trzy, czerwony, fioletowy i niewidzialny.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/part2.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.800 --> 00:05.360]  Zażegnał kulę gwiazdową pierwszym i zaraz stała się czerwonym odrzymem.
+[00:05.940 --> 00:07.760]  Ale nie zrobiło się jaśniej w mgławicy.
+[00:08.320 --> 00:10.640]  Ukłuł gwiazdę drugim promieniem, aż zbielała.
+[00:11.040 --> 00:15.180]  Powiedział do swego ucznia, pilnuj mi jej, a sam poszedł inne rozpalać.
+[00:15.440 --> 00:19.120]  Uczeń czekał tysiąc lat i drugi tysiąc, a inżynier nie wracał.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/part3.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.000 --> 00:01.500]  Zludziło mu się to czekanie.
+[00:01.760 --> 00:04.600]  Podkręcił gwiazdę i z białej stała się błękitna.
+[00:05.980 --> 00:08.720]  Spodobało mu się to i pomyślał, że już wszystko umie.
+[00:09.060 --> 00:11.300]  Chciał jeszcze podkręcić, ale się sparzył.
+[00:11.520 --> 00:15.120]  Poszukał w puzderku, które zostawił kosmogonik, a tam nic nie ma.
+[00:15.400 --> 00:16.460]  Jakoś za nad to nic.
+[00:17.180 --> 00:19.100]  Patrzał i nawet dna nie zobaczył.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/Part4.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.000 --> 00:02.740]  Domyślił się, że to niewidzialny promień.
+[00:02.960 --> 00:04.660]  Chciał poszturchać nim gwiazdę.
+[00:05.000 --> 00:06.140]  Nie wiedział jednak jak.
+[00:06.780 --> 00:09.520]  Wziął pudełko i cisnął całe w ogień.
+[00:10.440 --> 00:12.660]  Wszystkie chmury Andromedy zajaśniały wtedy,
+[00:13.000 --> 00:15.300]  jakby sto tysięcy słońc naraz zaświeciło
+[00:15.300 --> 00:17.800]  i stało się w całej mgławicy jasno jak w dzień.
+[00:19.260 --> 00:22.260]  Uradował się uczeń, ale niedługa była jego uciecha.
+[00:22.400 --> 00:23.660]  Gwiazda bowiem pękła.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>conda_hook & conda deactivate & conda deactivate & conda deactivate & conda activate base && env\Scripts\activate && cmd /v:on /c "set /p plik=Przeciagnij plik WAV tutaj i nacisnij Enter: && whisper "!plik:"=!" --model medium --language pl --word_timestamps True --output_format json"
+Przeciagnij plik WAV tutaj i nacisnij Enter: ".pinokio-temp/Part5.wav"
+C:\pinokio\api\Whisper-lokalny\env\lib\site-packages\whisper\transcribe.py:132: UserWarning: FP16 is not supported on CPU; using FP32 instead
+  warnings.warn("FP16 is not supported on CPU; using FP32 instead")
+[00:00.000 --> 00:03.060]  Nadleciał wtedy kosmogonik, widząc szkodę.
+[00:03.840 --> 00:07.460]  A że niczego nie chciał zmarnować, chwytał promienie i urabiał z nich planety.
+[00:08.780 --> 00:11.460]  Pierwszą stworzył gazową, drugą węglową,
+[00:11.960 --> 00:14.580]  a do trzeciej już mu tylko najcięższe metale zostały.
+[00:16.160 --> 00:18.380]  Wyszła więc z tego kula aktonowców.
+
+(env) (base) C:\pinokio\api\Whisper-lokalny>
